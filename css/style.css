@@ -1631,7 +1631,7 @@ textarea.contact-input {
 .project-links {
   position: absolute;
   right: 1rem;  
-  top: 64%;
+  top: 54%;
   transform: translateY(-50%);
   display: flex;
   gap: 0.6rem;
@@ -2043,6 +2043,10 @@ textarea.contact-input {
         padding: 0.5rem 0;
         font-size: 1.6rem !important; /* Matches your other links */
         background: transparent !important;
+    }
+
+    .profile-circle {
+        top: 1.75rem;
     }
 }
 
